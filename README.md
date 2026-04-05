@@ -20,9 +20,6 @@ Java project for managing a plant nursery system.
 - Java
 - NetBeans
 
-## Author
-Asma Alshaikh
-
 ## Screenshots
 
 ### Main Page
@@ -39,3 +36,6 @@ Asma Alshaikh
 
 ### Outdoor Plants Page
 ![Outdoor Plants](outdoor.png)
+
+## Author
+Asma Alshaikh
